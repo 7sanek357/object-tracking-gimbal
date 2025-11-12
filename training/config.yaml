@@ -1,0 +1,7 @@
+
+# Example YOLOv8 dataset config
+path: ./datasets/cats
+train: images/train
+val: images/val
+nc: 1
+names: ["cat"]
